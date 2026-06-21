@@ -1,0 +1,58 @@
+name: living_photo_app
+description: Living Photo Journal App
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  # Navigation
+  go_router: ^15.1.2
+  # Network
+  dio: ^5.7.0
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  # Video
+  video_player: ^2.9.2
+  # Media pick
+  image_picker: ^1.1.2
+  camera: ^0.11.0+2
+  # Permissions
+  permission_handler: ^11.3.1
+  # WebSocket
+  socket_io_client: ^3.0.2
+  # Image
+  cached_network_image: ^3.4.1
+  # Font
+  google_fonts: ^6.2.1
+  # Utils
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  path: ^1.9.1
+  visibility_detector: ^0.4.0+2
+  onesignal_flutter: ^5.2.5
+  ffmpeg_kit_flutter_new: ^4.2.1
+  video_thumbnail: ^0.5.3
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  freezed: ^3.0.0
+  json_serializable: ^6.9.0
+  riverpod_generator: ^2.6.3
+  custom_lint: ^0.7.5
+  riverpod_lint: ^2.6.3
+
+flutter:
+  uses-material-design: true
